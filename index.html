@@ -7,20 +7,6 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
-<script>
-const phoneNumber = "2348111585119";
-
-document.querySelectorAll(".product-card").forEach(card => {
-    const name = card.querySelector(".product-name").innerText;
-    const price = card.querySelector(".price").dataset.price;
-    const button = card.querySelector(".btn-whatsapp");
-
-    const message = `Hello, I want to order ${name} for ₦${price}`;
-    const whatsappLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
-
-    button.href = whatsappLink;
-});
-</script>
 
 <body>
 
@@ -42,79 +28,16 @@ document.querySelectorAll(".product-card").forEach(card => {
     </div>
 </section>
 
-<!-- PRODUCTS -->
-<section class="products" id="shop">
-    <h2 class="section-title">Our Collection</h2>
+
 
     <div class="product-grid">
-
-    <div class="product-card">
-        <img src="Influencer Light.jpeg" alt="">
-        <h3 class="product-name">Influencer Light</h3>
-        <p class="price" data-price="10500">₦10,500</p>
-        <a class="btn-whatsapp" href="#" target="_blank">Order on WhatsApp</a>
-    </div>
-
-    <div class="product-card">
-        <img src="Face wash.jpeg" alt="">
-        <h3 class="product-name">Face Wash</h3>
-        <p class="price" data-price="2500">₦2,500</p>
-        <a class="btn-whatsapp" href="#" target="_blank">Order on WhatsApp</a>
-    </div>
-
-    <div class="product-card">
-        <img src="Menstruation Belt.jpeg" alt="">
-        <h3 class="product-name">Menstruation Belt</h3>
-        <p class="price" data-price="10500">₦10,500</p>
-        <a class="btn-whatsapp" href="#" target="_blank">Order on WhatsApp</a>
-    </div>
-
-    <div class="product-card">
-        <img src="L16 tripod.jpeg" alt="">
-        <h3 class="product-name">L16 Tripod</h3>
-        <p class="price" data-price="20000">₦20,000</p>
-        <a class="btn-whatsapp" href="#" target="_blank">Order on WhatsApp</a>
-    </div>
-
-    <div class="product-card">
-        <img src="K29.jpeg" alt="">
-        <h3 class="product-name">K29</h3>
-        <p class="price" data-price="20000">₦20,000</p>
-        <a class="btn-whatsapp" href="#" target="_blank">Order on WhatsApp</a>
-    </div>
-
-    <div class="product-card">
-        <img src="Led800.jpeg" alt="">
-        <h3 class="product-name">LED 800</h3>
-        <p class="price" data-price="40000">₦40,000</p>
-        <a class="btn-whatsapp" href="#" target="_blank">Order on WhatsApp</a>
-    </div>
-
-    <div class="product-card">
-        <img src="Led.jpeg" alt="">
-        <h3 class="product-name">LED 600</h3>
-        <p class="price" data-price="33500">₦33,500</p>
-        <a class="btn-whatsapp" href="#" target="_blank">Order on WhatsApp</a>
-    </div>
-
-    <div class="product-card">
-        <img src="Selfie Stick.jpeg" alt="">
-        <h3 class="product-name">Selfie Stick</h3>
-        <p class="price" data-price="4500">₦4,500</p>
-        <a class="btn-whatsapp" href="#" target="_blank">Order on WhatsApp</a>
-    </div>
-
-</div>
-
-
-    <!-- <div class="product-grid">
 
         <div class="product-card">
             <img src="Influencer Light.jpeg" alt="">
             <h3>Influencer Light</h3>
             <p class="price">₦10,500</p>
             <a class="btn-whatsapp"
-               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Classic%20Black%20Dress%20for%20₦14,500"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Influencer%20Light%20for%20₦10,500"
                target="_blank">
                Order on WhatsApp
             </a>
@@ -125,7 +48,7 @@ document.querySelectorAll(".product-card").forEach(card => {
             <h3>Face Wash</h3>
             <p class="price">₦2,500</p>
             <a class="btn-whatsapp"
-               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Classic%20Black%20Dress%20for%20₦14,500"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Face%20Wash%20for%20₦2,500"
                target="_blank">
                Order on WhatsApp
             </a>
@@ -136,7 +59,7 @@ document.querySelectorAll(".product-card").forEach(card => {
             <h3>Menstruation Belt</h3>
             <p class="price">₦10,500</p>
             <a class="btn-whatsapp"
-               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Casual%20Two%20Piece%20for%20₦12,000"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Menstruation%20Belt%20for%20₦10,500"
                target="_blank">
                Order on WhatsApp
             </a>
@@ -158,7 +81,7 @@ document.querySelectorAll(".product-card").forEach(card => {
             <h3>K29</h3>
             <p class="price">₦20,000</p>
             <a class="btn-whatsapp"
-               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Casual%20Two%20Piece%20for%20₦12,000"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20K29%20for%20₦20,000"
                target="_blank">
                Order on WhatsApp
             </a>
@@ -169,7 +92,7 @@ document.querySelectorAll(".product-card").forEach(card => {
             <h3>Led800</h3>
             <p class="price">₦40,000</p>
             <a class="btn-whatsapp"
-               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Casual%20Two%20Piece%20for%20₦12,000"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Led%20800%20for%20₦40,000"
                target="_blank">
                Order on WhatsApp
             </a>
@@ -180,7 +103,7 @@ document.querySelectorAll(".product-card").forEach(card => {
             <h3>Led600</h3>
             <p class="price">₦33,500</p>
             <a class="btn-whatsapp"
-               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Casual%20Two%20Piece%20for%20₦12,000"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Led%20600%20for%20₦33,500"
                target="_blank">
                Order on WhatsApp
             </a>
@@ -191,14 +114,47 @@ document.querySelectorAll(".product-card").forEach(card => {
             <h3>Selfie Stick</h3>
             <p class="price">₦4,500</p>
             <a class="btn-whatsapp"
-               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Casual%20Two%20Piece%20for%20₦12,000"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Selfie%20Stick%20for%20₦4,500"
+               target="_blank">
+               Order on WhatsApp
+            </a>
+        </div>
+
+        <div class="product-card">
+            <img src="Umbrella.jpeg" alt="">
+            <h3>Umbrella</h3>
+            <p class="price">₦4,500</p>
+            <a class="btn-whatsapp"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Umbrella%20for%20₦4,500"
+               target="_blank">
+               Order on WhatsApp
+            </a>
+        </div>
+
+        <div class="product-card">
+            <img src="3 in 1 Box Towel.jpeg" alt="">
+            <h3>3 in 1 Box Towel</h3>
+            <p class="price">₦6,000</p>
+            <a class="btn-whatsapp"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%203%20in%201%20Box%20Towel%20for%20₦4,500"
+               target="_blank">
+               Order on WhatsApp
+            </a>
+        </div>
+
+        <div class="product-card">
+            <img src="Hot Brush.jpeg" alt="">
+            <h3>Hot Brush</h3>
+            <p class="price">₦6,000</p>
+            <a class="btn-whatsapp"
+               href="https://wa.me/2348111585119?text=Hello%20I%20want%20to%20order%20the%20Hot%20Brush%20for%20₦6,000"
                target="_blank">
                Order on WhatsApp
             </a>
         </div>
 
     </div>
-     -->
+
 </section>
 
 <!-- TRUST SECTION -->
